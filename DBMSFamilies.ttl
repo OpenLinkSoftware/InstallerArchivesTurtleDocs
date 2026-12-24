@@ -21,7 +21,7 @@ sourceDAV:
    schema:name "OpenLink Software DBMS Families -- WebDAV hosted TURTLE Document"^^xsd:string ;
    dcterms:format "text/turtle" ;
    schema:dateCreated "2013-01-01T13:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2024-04-29T13:41:00+01:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:author <http://www.openlinksw.com/#this> ;
    schema:license <http://creativecommons.org/licenses/by/4.0/deed.en_US> ;
    cc:attributionName  "OpenLink Software" ;
@@ -31,7 +31,7 @@ source: a schema:CreativeWork ;
    schema:name "OpenLink DBMS Families"^^xsd:string ;
    schema:comment """This is a turtle document that uses Linked Data oriented content to describe OpenLink DBMS Families"""@en ;
    schema:dateCreated "2013-01-01T13:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2019-12-18T10:38:00-05:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:author <http://www.openlinksw.com/#this> ;
    schema:license <http://creativecommons.org/licenses/by/4.0/deed.en_US> ;
    cc:attributionName  "OpenLink Software" ;
@@ -42,6 +42,7 @@ source: a schema:CreativeWork ;
               <http://data.openlinksw.com/oplweb/dbms_family/Progress#this> ,
               <http://data.openlinksw.com/oplweb/dbms_family/Ingres#this> ,
               <http://data.openlinksw.com/oplweb/dbms_family/MySQL#this> ,
+              <http://data.openlinksw.com/oplweb/dbms_family/SQLite#this> ,
               <http://data.openlinksw.com/oplweb/dbms_family/SQLServer#this> ,
               <http://data.openlinksw.com/oplweb/dbms_family/DB2#this> ,
               <http://data.openlinksw.com/oplweb/dbms_family/PostgreSQL#this> ,
@@ -180,7 +181,8 @@ source: a schema:CreativeWork ;
     oplsof:DbmsFamilyVendor <http://data.openlinksw.com/oplweb/vendor/MySQLAB#this> ;
     oplsof:hasDatabaseEngine <http://data.openlinksw.com/oplweb/dbms_engine/mys3#this>,
         <http://data.openlinksw.com/oplweb/dbms_engine/mys4#this>,
-        <http://data.openlinksw.com/oplweb/dbms_engine/mys5#this> ;
+        <http://data.openlinksw.com/oplweb/dbms_engine/mys5#this>,
+        <http://data.openlinksw.com/oplweb/dbms_engine/mys8#this> ;
     # oplpro:hasProduct <http://data.openlinksw.com/oplweb/product/dotnet-mysql-mt#this>,
     #     <http://data.openlinksw.com/oplweb/product/jdbc-mysql-mt#this>,
     #     <http://data.openlinksw.com/oplweb/product/odbc-mysql-ee#this>,
@@ -188,6 +190,14 @@ source: a schema:CreativeWork ;
     #     <http://data.openlinksw.com/oplweb/product/odbc-mysql-st#this> ;
     owl:sameAs <http://dbpedia.org/resource/MySQL> ;
     schema:logo <https://uda.openlinksw.com/images/mysql-logo-200.png> .
+
+<http://data.openlinksw.com/oplweb/dbms_family/SQLite#this> a oplsof:DbmsFamily ;
+    wdrs:describedby source: ;
+    schema:name "SQLite Database Family" ;
+    skos:altLabel "SQLite" ;
+    oplsof:DbmsFamilyName "SQLite" ;
+    oplsof:hasDatabaseEngine <http://data.openlinksw.com/oplweb/dbms_engine/sqlite3#this> ;
+    owl:sameAs <http://dbpedia.org/resource/SQLite> .
 
 <http://data.openlinksw.com/oplweb/dbms_family/PrestoDB#this> a oplsof:DbmsFamily ;
     wdrs:describedby source: ;

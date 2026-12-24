@@ -22,7 +22,7 @@ sourceDAV:
    schema:name "OpenLink Software Database Engines -- WebDAV hosted TURTLE Document"^^xsd:string ;
    dcterms:format "text/turtle" ;
    schema:dateCreated "2013-01-01T13:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2024-04-29T00:00:00-05:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:author <http://www.openlinksw.com/#this> ;
    schema:license <http://creativecommons.org/licenses/by/4.0/deed.en_US> ;
    cc:attributionName  "OpenLink Software" ;
@@ -32,7 +32,7 @@ source: a schema:CreativeWork ;
    schema:name "OpenLink Database Engines"^^xsd:string ;
    schema:comment """This is a turtle document that uses Linked Data oriented content to describe OpenLink Database Engines"""@en ;
    schema:dateCreated "2013-01-01T13:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2019-09-19T12:35:00-05:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:author <http://www.openlinksw.com/#this> ;
    schema:license <http://creativecommons.org/licenses/by/4.0/deed.en_US> ;
    cc:attributionName  "OpenLink Software" ;
@@ -55,6 +55,8 @@ source: a schema:CreativeWork ;
               <http://data.openlinksw.com/oplweb/dbms_engine/mys3#this> ,
               <http://data.openlinksw.com/oplweb/dbms_engine/mys4#this> ,
               <http://data.openlinksw.com/oplweb/dbms_engine/mys5#this> ,
+              <http://data.openlinksw.com/oplweb/dbms_engine/mys8#this> ,
+              <http://data.openlinksw.com/oplweb/dbms_engine/sqlite3#this> ,
               <http://data.openlinksw.com/oplweb/dbms_engine/odbc#this> ,
               <http://data.openlinksw.com/oplweb/dbms_engine/opendata#this> ,
               <http://data.openlinksw.com/oplweb/dbms_engine/ora10#this> ,
@@ -1488,6 +1490,26 @@ source: a schema:CreativeWork ;
         <http://data.openlinksw.com/oplweb/product/odbc-mysql-mt#this>,
         <http://data.openlinksw.com/oplweb/product/odbc-mysql-st#this> ;
     oplsof:hasDatabaseFamily <http://data.openlinksw.com/oplweb/dbms_family/MySQL#this> .
+
+<http://data.openlinksw.com/oplweb/dbms_engine/mys8#this> a oplsof:DbmsEngine ;
+    wdrs:describedby source: ;
+    skos:altLabel "MySQL 8.x" ;
+    schema:name "MySQL 8.x Database Engine" ;
+    oplsof:DbmsEngineOldArchiveCode "y8" ;
+    oplsof:hasDbmsEngineVersion "8.x" ;
+    oplpro:hasProduct <http://data.openlinksw.com/oplweb/product/odbc-mysql-mt#this>,
+        <http://data.openlinksw.com/oplweb/product/odbc-mysql-st#this> ;
+    oplsof:hasDatabaseFamily <http://data.openlinksw.com/oplweb/dbms_family/MySQL#this> .
+
+<http://data.openlinksw.com/oplweb/dbms_engine/sqlite3#this> a oplsof:DbmsEngine ;
+    wdrs:describedby source: ;
+    skos:altLabel "SQLite 3.x" ;
+    schema:name "SQLite 3.x Database Engine" ;
+    oplsof:DbmsEngineOldArchiveCode "sq" ;
+    oplsof:hasDbmsEngineVersion "3.x" ;
+    oplpro:hasProduct <http://data.openlinksw.com/oplweb/product/odbc-sqlite-mt#this>,
+        <http://data.openlinksw.com/oplweb/product/odbc-sqlite-st#this> ;
+    oplsof:hasDatabaseFamily <http://data.openlinksw.com/oplweb/dbms_family/SQLite#this> .
 
 <http://data.openlinksw.com/oplweb/dbms_engine/odbc#this> a oplsof:DbmsEngine ;
     wdrs:describedby source: ;
