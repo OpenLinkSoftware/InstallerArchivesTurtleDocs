@@ -78,6 +78,7 @@ source: a schema:CreativeWork ;
          <http://www.openlinksw.com/ontology/software#PostgreSQL>,
          <http://www.openlinksw.com/ontology/software#Progress>,
          <http://www.openlinksw.com/ontology/software#SQLServer>,
+         <http://www.openlinksw.com/ontology/software#SQLite>,
          <http://www.openlinksw.com/ontology/software#Sybase> ;
      oplsof:hasOperatingSystemFamily <http://data.openlinksw.com/oplweb/opsys_family/.NETCLR#this>,
          <http://data.openlinksw.com/oplweb/opsys_family/AIX#this>,

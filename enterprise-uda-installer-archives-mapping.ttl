@@ -29,7 +29,7 @@ sourceDAV:
    dcterms:format "text/turtle" ;
    cc:attributionURL <http://www.openlinksw.com/dataspace/organization/openlink#this> ;
    schema:dateCreated  "2015-08-20T18:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2025-11-28T13:52:00+01:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:license <http://creativecommons.org/licenses/by/4.0/deed.en_US> ;
    owl:sameAs source: .
 
@@ -37,7 +37,7 @@ source: a schema:CreativeWork ;
    schema:name "OpenLink UDA Enterpise Edition Installer Archives Description Document"^^xsd:string ;
    schema:comment """This is a turtle document that uses Linked Data oriented content to describe OpenLink UDA Enterpise Edition Installer Archives"""@en ;
    schema:dateCreated  "2015-08-20T18:00:00-05:00"^^xsd:dateTime ;
-   schema:dateModified "2025-11-28T09:46:00-00:00"^^xsd:dateTime ;
+   schema:dateModified "2026-12-24T12:00:00+00:00"^^xsd:dateTime ;
    schema:creator <http://www.openlinksw.com/#this>;
    schema:about
         <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3mxo3zzzzdmg70MacOSX107Universal#this> ,
@@ -351,7 +351,18 @@ source: a schema:CreativeWork ;
 	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3opljdbctaz100GenericLinuxGlibc21264Bitx8664#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3oplodbctaz100GenericLinuxGlibc21264Bitx8664#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3odbcmvtaz100GenericLinuxGlibc21264Bitx8664#this> ,
-	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3jdbcsvtaz100GenericLinuxGlibc21264Bitx8664#this> .
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3jdbcsvtaz100GenericLinuxGlibc21264Bitx8664#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1o3zzzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1ajzzzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1aozzzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1brzzzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10g7zzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10mzzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10sqzzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y3zzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y4zzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y5zzdmg100MacOSX11Universal#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y8zzdmg100MacOSX11Universal#this> .
 
 ############## Version 6.3
 
@@ -12590,7 +12601,7 @@ source: a schema:CreativeWork ;
     a oplinst:FileSizeSpecification, schema:CreativeWork ;
     schema:name "File Size Details -- waadm12z.msi on Windows XP/Vista/7/8/10/Server 20xx (64 Bit) (x86_64) (with location OpenLink Download Amazon S3 HTTP Depot)" ;
     oplinst:hasMeasurementUnit "Bytes" ;
-    oplinst:hasMeasurementValue "(2336768"^^xsd:integer ;
+    oplinst:hasMeasurementValue "2336768"^^xsd:integer ;
     oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3waado12zmsiWindowsXPVista764Bitx8664#this> ;
     wdrs:describedby source: .
 
@@ -13758,3 +13769,480 @@ source: a schema:CreativeWork ;
     wdrs:describedby source: .    
 
 
+
+### UDA 10.0 macOS 11 installers ###
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1o3zzzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+    schema:CreativeWork ,
+    <http://www.openlinksw.com/ontology/installers#UDAMTInstallerArchive> ,
+    <http://www.openlinksw.com/ontology/installers#UDAMT100InstallerArchive> ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1o3zzzz.dmg" ;
+    schema:dateCreated "2026-12-16T22:34:18+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1o3zzzz.dmg> ;
+    schema:name "Generic ODBC Client Driver Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "Generic ODBC Client Driver Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/O3#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1o3zzzzdmg100MacOS11x64Bitx8664FileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTGenericClientInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10DB2#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Informix#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Ingres#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Oracle#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Progress#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Sybase#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:odbc ;
+    # oplsof:hasDatabaseFamily oplsof:ODBCBridge ;
+    oplsof:hasDbmsEngineVersion oplsof:DBEngineVersionAny ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1o3zzzzdmg100MacOS11x64Bitx8664FileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1o3zzzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "11017647"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1o3zzzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1ajzzzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1ajzzzz.dmg" ;
+    schema:dateCreated "2026-12-19T02:07:50+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1ajzzzz.dmg> ;
+    schema:name "JDBC Data Sources Bridge Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "JDBC Data Sources Bridge Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AJ#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1ajzzzzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10JDBCBridge#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:jdbc ;
+    oplsof:hasDatabaseFamily oplsof:JDBCBridge ;
+    oplsof:hasDbmsEngineVersion "3" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1ajzzzzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1ajzzzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "2938864"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1ajzzzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1aozzzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1aozzzz.dmg" ;
+    schema:dateCreated "2026-12-19T02:09:25+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1aozzzz.dmg> ;
+    schema:name "ODBC Data Sources Bridge Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "ODBC Data Sources Bridge Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AO#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1aozzzzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10ODBCBridge#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:odbc ;
+    oplsof:hasDatabaseFamily oplsof:ODBCBridge ;
+    oplsof:hasDbmsEngineVersion "3.5.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1aozzzzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1aozzzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5422266"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1aozzzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1brzzzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1brzzzz.dmg" ;
+    schema:dateCreated "2026-12-23T17:15:35+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1brzzzz.dmg> ;
+    schema:name "Request Broker Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "Request Broker Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/BR#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1brzzzzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerRBrokerInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10DB2#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Informix#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Ingres#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Oracle#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Progress#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10DB2#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Informix#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Ingres#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Oracle#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Progress#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10DB2#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Informix#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Ingres#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Oracle#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Progress#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10DB2#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Informix#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Ingres#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10JDBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10ODBCBridge#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Oracle#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Progress#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Sybase#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1brzzzzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1brzzzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "35873006"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1brzzzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10g7zzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10g7zz.dmg" ;
+    schema:dateCreated "2026-12-19T02:09:59+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10g7zz.dmg> ;
+    schema:name "PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10g7zzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10PostgreSQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10PostgreSQL#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:PostgreSQL7,
+        oplsof:PostgreSQL8,
+        oplsof:PostgreSQL9,
+        oplsof:PostgreSQL10,
+        oplsof:PostgreSQL11,
+        oplsof:PostgreSQL12 ;
+    oplsof:hasDatabaseFamily oplsof:PostgreSQL ;
+    oplsof:hasDbmsEngineVersion "7.x", "8.x", "9.x", "10.x", "11.x", "12.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10g7zzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10g7zz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5305178"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10g7zzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10mzzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10mzzz.dmg" ;
+    schema:dateCreated "2026-12-19T02:10:36+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10mzzz.dmg> ;
+    schema:name "Sybase 10.x, 11.x, 12.x, 15.x, Microsoft SQL Server 6.x - 2022 and SQL Azure Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "Sybase 10.x, 11.x, 12.x, 15.x, Microsoft SQL Server 6.x - 2022 and SQL Azure Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10mzzzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10Sybase#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10SQLServer#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10Sybase#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:SQLServer6,
+        oplsof:SQLServer7,
+        oplsof:SQLServer2000,
+        oplsof:SQLServer2005,
+        oplsof:SQLServer2008,
+        oplsof:SQLServer2008R2,
+        oplsof:SQLServer2012,
+        oplsof:SQLServer2014,
+        oplsof:SQLServer2016,
+        oplsof:SQLServer2017,
+        oplsof:SQLServer2019,
+        oplsof:SQLServer2022,
+        oplsof:Sybase10,
+        oplsof:Sybase11,
+        oplsof:Sybase12,
+        oplsof:Sybase15 ;
+    oplsof:hasDatabaseFamily oplsof:SQLServer,
+        oplsof:Sybase ;
+    oplsof:hasDbmsEngineVersion "10.x", "11.x", "12.x", "15.x", "6.x - 2022" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10mzzzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10mzzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "6832143"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10mzzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10sqzzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10sqzz.dmg" ;
+    schema:dateCreated "2026-12-19T02:11:06+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10sqzz.dmg> ;
+    schema:name "SQLite 3.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "SQLite 3.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10sqzzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10SQLite#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10SQLite#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10SQLite#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10SQLite#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:SQLite3 ;
+    oplsof:hasDatabaseFamily oplsof:SQLite ;
+    oplsof:hasDbmsEngineVersion "3.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10sqzzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10sqzz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "6251929"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10sqzzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y3zzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10y3zz.dmg" ;
+    schema:dateCreated "2026-12-19T02:07:57+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10y3zz.dmg> ;
+    schema:name "MySQL 3.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "MySQL 3.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10y3zzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10MySQL#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:MySQL3 ;
+    oplsof:hasDatabaseFamily oplsof:MySQL ;
+    oplsof:hasDbmsEngineVersion "3.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10y3zzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10y3zz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5226463"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y3zzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y4zzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10y4zz.dmg" ;
+    schema:dateCreated "2026-12-19T02:08:23+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10y4zz.dmg> ;
+    schema:name "MySQL 4.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "MySQL 4.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10y4zzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10MySQL#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:MySQL4 ;
+    oplsof:hasDatabaseFamily oplsof:MySQL ;
+    oplsof:hasDbmsEngineVersion "4.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10y4zzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10y4zz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5232646"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y4zzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y5zzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10y5zz.dmg" ;
+    schema:dateCreated "2026-12-19T02:08:30+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10y5zz.dmg> ;
+    schema:name "MySQL 5.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "MySQL 5.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10y5zzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10MySQL#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:MySQL5 ;
+    oplsof:hasDatabaseFamily oplsof:MySQL ;
+    oplsof:hasDbmsEngineVersion "5.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10y5zzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10y5zz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5252032"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y5zzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
+
+
+<http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y8zzdmg100MacOSX11Universal#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDAMTInstallerArchive ,
+        oplinst:UDAMT100InstallerArchive ;
+    dcterms:format "application/x-apple-diskimage" ;
+    dcterms:identifier "m1m10y8zz.dmg" ;
+    schema:dateCreated "2026-12-19T02:08:57+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/universal-apple-macos11-64/m1m10y8zz.dmg> ;
+    schema:name "MySQL 8.x Database Agent Installer Archive for macOS 11.x (Universal) and Higher -- Amazon S3 HTTP Depot" ;
+    skos:altLabel "MySQL 8.x Database Agent Installer" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/AD#this> ;
+    oplinst:hasFileSizeSpecification <#https3m1m10y8zzdmg100MacOSX11UniversalFileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/MTServerDBInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionADONETRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionJDBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionODBCRelease10MySQL#this>,
+        <http://data.openlinksw.com/oplweb/product_release/UDAMultiTierEnterpriseEditionAnyDataAccessRelease10MySQL#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:MySQL8 ;
+    oplsof:hasDatabaseFamily oplsof:MySQL ;
+    oplsof:hasDbmsEngineVersion "8.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/universal-apple-macos11-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:MacOSX ;
+    oplsof:hasOpsysVersion "11.x" ;
+    wdrs:describedby source: .
+
+<#https3m1m10y8zzdmg100MacOSX11UniversalFileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- m1m10y8zz.dmg on macOS 11.x (Universal) (with location Amazon S3 HTTP Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5251970"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDAMTEnterprisehttps3m1m10y8zzdmg100MacOSX11Universal#this> ;
+    wdrs:describedby source: .
