@@ -308,6 +308,7 @@ source:
 
 	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3sqllttaz100GenericLinuxGlibc21264Bitx8664#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3sqllttaz100Windows98XPVista7WKS2000810Server20xx64Bitx8664#this> ,
+	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3wal10jzzzmsi100Windows98XPVista7WKS2000810Server20xx64Bitx8664#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3m1l10mzzzdmg100macS11Universal#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3m1l10g7zzdmg100macOS11Universal#this> ,
 	<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3m1l10jzzzdmg100macOS11Universal#this> ,
@@ -10522,6 +10523,41 @@ source:
     oplinst:hasMeasurementUnit "Bytes" ;
     oplinst:hasMeasurementValue "8728576"^^xsd:integer ;
     oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3sqllttaz100Windows98XPVista7WKS2000810Server20xx64Bitx8664#this> ;
+    wdrs:describedby source: .
+
+<http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3wal10jzzzmsi100Windows98XPVista7WKS2000810Server20xx64Bitx8664#this>
+    a oplinst:InstallerArchive ,
+        schema:CreativeWork ,
+        oplinst:UDASTInstallerArchive ,
+        oplinst:UDASTLiteInstallerArchive ,
+        oplinst:UDASTLite100InstallerArchive ;
+    dcterms:format "application/x-msdownload" ;
+    dcterms:identifier "wal10jzzz.msi" ;
+    oplinst:hasInstallerArchiveScript oplinst:UDAEnterpriseAndSingleTierInstallerScript ;
+    schema:dateCreated "2025-11-18T20:36:40+00:00"^^xsd:dateTime ;
+    schema:downloadUrl <https://download3.openlinksw.com/uda/components/10.0/x86_64-generic-win-64/wal10jzzz.msi> ;
+    schema:name "Lite Edition (Single-Tier) ODBC Driver Installer Archive for JDBC Data Sources on Windows 98/2000/XP/Vista/7/8/10/Server 20xx (64 Bit) (x86_64) and Higher -- Amazon S3 HTTPS Depot" ;
+    skos:altLabel "Lite Edition ODBC Driver Installer for JDBC Data Sources" ;
+    opldep:hasDepot <https://download3.openlinksw.com/#this> ;
+    oplinst:hasComponentCode <http://data.openlinksw.com/oplweb/component_code/L10#this> ;
+    oplinst:hasFileSizeSpecification <#https3wal10jzzzmsi100Windows98XPVista7WKS2000810Server20xx64Bitx8664FileSpecification> ;
+    oplinst:hasInstallerArchiveCategory <http://data.openlinksw.com/oplweb/component_category/STLiteInstaller#this> ;
+    oplinst:isInstallerArchiveOf <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionODBCRelease10JDBCBridge#this> ;
+    oplpro:versionText "10.0" ;
+    oplsof:hasDatabaseEngine oplsof:jdbc ;
+    oplsof:hasDatabaseFamily oplsof:JDBCBridge ;
+    oplsof:hasDbmsEngineVersion "4.x" ;
+    oplsof:hasOperatingSystem <http://data.openlinksw.com/oplweb/opsys/x86_64-generic-win-64#this> ;
+    oplsof:hasOperatingSystemFamily oplsof:Windows ;
+    oplsof:hasOpsysVersion "98/2000/XP/Vista/7/8/10/Server 20xx" ;
+    wdrs:describedby source: .
+
+<#https3wal10jzzzmsi100Windows98XPVista7WKS2000810Server20xx64Bitx8664FileSpecification>
+    a oplinst:FileSizeSpecification, schema:CreativeWork ;
+    schema:name "File Size Details -- wal10jzzz.msi on Windows 98/2000/XP/Vista/7/8/10/Server 20xx (64 Bit) (x86_64) (with location OpenLink Download Amazon S3 HTTPS Depot)" ;
+    oplinst:hasMeasurementUnit "Bytes" ;
+    oplinst:hasMeasurementValue "5722112"^^xsd:integer ;
+    oplinst:isFileSizeSpecificationOf <http://data.openlinksw.com/oplweb/installer/UDASTLitehttps3wal10jzzzmsi100Windows98XPVista7WKS2000810Server20xx64Bitx8664#this> ;
     wdrs:describedby source: .
 
 #### UDA 10.0 macOS 11.x (M1)  ####
