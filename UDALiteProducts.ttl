@@ -1285,6 +1285,7 @@ AIX ODBC Driver, Mac OS X ODBC Driver, Sybase JDBC Driver, Sybase ADO.NET Provid
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionJDBCRelease7ODBCBridge#this> ,
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionJDBCRelease8ODBCBridge#this> ,
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionJDBCRelease9ODBCBridge#this> ,
+                      <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionJDBCRelease10ODBCBridge#this> ,
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionAnyDataAccessRelease8ODBCBridge#this> ,
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionAnyDataAccessRelease9ODBCBridge#this> ,
                       <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionAnyDataAccessRelease10ODBCBridge#this> ;
