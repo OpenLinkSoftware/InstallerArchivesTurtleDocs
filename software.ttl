@@ -130,6 +130,7 @@
       oplsof:WorldWideWeb ,
       oplsof:SQLServer                  ,
       oplsof:MySQL                      ,
+      oplsof:SQLite                     ,
       oplsof:Sybase                     ,
       oplsof:Informix                   ,
       oplsof:Progress                   ,
@@ -188,6 +189,8 @@
       oplsof:MySQL3                     ,
       oplsof:MySQL4                     ,
       oplsof:MySQL5                     ,
+      oplsof:MySQL8                     ,
+      oplsof:SQLite3                    ,
       oplsof:Sybase10                   ,
       oplsof:Sybase11                   ,
       oplsof:Sybase12                   ,
@@ -326,6 +329,7 @@
       oplsof:WorldWideWeb ,
       oplsof:SQLServer                  ,
       oplsof:MySQL                      ,
+      oplsof:SQLite                     ,
       oplsof:Sybase                     ,
       oplsof:Informix                   ,
       oplsof:Progress                   ,
@@ -384,6 +388,8 @@
       oplsof:MySQL3                     ,
       oplsof:MySQL4                     ,
       oplsof:MySQL5                     ,
+      oplsof:MySQL8                     ,
+      oplsof:SQLite3                    ,
       oplsof:Sybase10                   ,
       oplsof:Sybase11                   ,
       oplsof:Sybase12                   ,
@@ -563,6 +569,7 @@
       oplsof:WorldWideWeb ,
       oplsof:SQLServer                  ,
       oplsof:MySQL                      ,
+      oplsof:SQLite                     ,
       oplsof:Sybase                     ,
       oplsof:Informix                   ,
       oplsof:Progress                   ,
@@ -621,6 +628,8 @@
       oplsof:MySQL3                     ,
       oplsof:MySQL4                     ,
       oplsof:MySQL5                     ,
+      oplsof:MySQL8                     ,
+      oplsof:SQLite3                    ,
       oplsof:Sybase10                   ,
       oplsof:Sybase11                   ,
       oplsof:Sybase12                   ,
@@ -1739,6 +1748,12 @@ oplsof:MySQL a oplsof:DbmsFamily ;
   schema:name """MySQL Database Family""" ;
   rdfs:label "MySQL Database Family"^^xsd:string .
 
+oplsof:SQLite a oplsof:DbmsFamily ;
+  owl:sameAs <http://data.openlinksw.com/oplweb/dbms_family/SQLite#this> ;
+  rdfs:isDefinedBy <http://www.openlinksw.com/ontology/software#> ;
+  schema:name """SQLite Database Family""" ;
+  rdfs:label "SQLite Database Family"^^xsd:string .
+
 oplsof:Sybase a oplsof:DbmsFamily ;
   owl:sameAs <http://data.openlinksw.com/oplweb/dbms_family/Sybase#this> ;
   rdfs:isDefinedBy <http://www.openlinksw.com/ontology/software#> ;
@@ -2281,6 +2296,24 @@ oplsof:MySQL5 a oplsof:DbmsEngine ;
   schema:name """MySQL 5.x Database Engine""" ;
   rdfs:label "MySQL 5.x Database Engine"^^xsd:string ;
   oplsof:hasDbmsEngineVersion "5.x"^^xsd:string .
+
+oplsof:MySQL8 a oplsof:DbmsEngine ;
+  oplpro:hasCategory <http://data.openlinksw.com/oplweb/product_category/SqlRdbms#this> ;
+  oplsof:hasDatabaseFamily oplsof:MySQL ;
+  owl:sameAs <http://data.openlinksw.com/oplweb/dbms_engine/mys8#this> ;
+  rdfs:isDefinedBy <http://www.openlinksw.com/ontology/software#> ;
+  schema:name """MySQL 8.x Database Engine""" ;
+  rdfs:label "MySQL 8.x Database Engine"^^xsd:string ;
+  oplsof:hasDbmsEngineVersion "8.x"^^xsd:string .
+
+oplsof:SQLite3 a oplsof:DbmsEngine ;
+  oplpro:hasCategory <http://data.openlinksw.com/oplweb/product_category/SqlRdbms#this> ;
+  oplsof:hasDatabaseFamily oplsof:SQLite ;
+  owl:sameAs <http://data.openlinksw.com/oplweb/dbms_engine/sqlite3#this> ;
+  rdfs:isDefinedBy <http://www.openlinksw.com/ontology/software#> ;
+  schema:name """SQLite 3.x Database Engine""" ;
+  rdfs:label "SQLite 3.x Database Engine"^^xsd:string ;
+  oplsof:hasDbmsEngineVersion "3.x"^^xsd:string .
 
 oplsof:Sybase10 a oplsof:DbmsEngine ;
   oplpro:hasCategory <http://data.openlinksw.com/oplweb/product_category/SqlRdbms#this> ;
