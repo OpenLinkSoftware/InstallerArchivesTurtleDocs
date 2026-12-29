@@ -61,8 +61,9 @@ source: a schema:CreativeWork ;
     schema:name ".NET CLR" ;
     schema:description "OS Agnostic  Virtualization Layer" ;
     oplven:hasVendor <http://data.openlinksw.com/oplweb/vendor/MicrosoftCorporation#this> ;
-    is schema:about of <http://en.wikipedia.org/wiki/.Net_Framework/> ;
     skos:altLabel "OS Agnostic Virtualization Layer" .
+
+<http://en.wikipedia.org/wiki/.Net_Framework/> schema:about <http://data.openlinksw.com/oplweb/processor_family/.NETCLR#this> .
 
 <http://data.openlinksw.com/oplweb/processor_family/Alpha#this> a oplmch:ProcessorFamily ;
     wdrs:describedby source: ;
@@ -88,8 +89,9 @@ source: a schema:CreativeWork ;
     schema:name "Java Virtual Machine" ;
     schema:description "OS Agnostic Virtualization Layer" ;
     oplven:hasVendor <http://data.openlinksw.com/oplweb/vendor/SunMicrosystems#this> ;
-    is schema:about of <http://en.wikipedia.org/wiki/Java_virtual_machine/> ;
     skos:altLabel "OS Agnostic Virtualization Layer" .
+
+<http://en.wikipedia.org/wiki/Java_virtual_machine/> schema:about <http://data.openlinksw.com/oplweb/processor_family/JavaVirtualMachine#this> .
 
 <http://data.openlinksw.com/oplweb/processor_family/MIPs#this> a oplmch:ProcessorFamily ;
     wdrs:describedby source: ;
@@ -110,8 +112,9 @@ source: a schema:CreativeWork ;
     schema:name "Mono CLR" ;
     schema:description "Processor Agnostic Virtualization Layer" ;
     oplven:hasVendor <http://data.openlinksw.com/oplweb/vendor/OpenSource#this> ;
-    is schema:about of <http://en.wikipedia.org/wiki/Mono_%28software%29/> ;
     skos:altLabel "Processor Agnostic Virtualization Layer" .
+
+<http://en.wikipedia.org/wiki/Mono_%28software%29/> schema:about <http://data.openlinksw.com/oplweb/processor_family/MonoCLR#this> .
 
 <http://data.openlinksw.com/oplweb/processor_family/OpenLink#this> a oplmch:ProcessorFamily ;
     wdrs:describedby source: ;
