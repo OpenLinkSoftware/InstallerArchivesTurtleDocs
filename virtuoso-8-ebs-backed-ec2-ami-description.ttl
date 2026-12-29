@@ -84,8 +84,9 @@ source:
                         <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#LinkedData>,
                         <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL>;
     schema:isPartOf     <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
-    wdrs:describedby    <> ;
-    is schema:about of  <> .
+    wdrs:describedby    <> .
+
+<> schema:about <https://aws.amazon.com/marketplace/pp/B011VMCZ8K#> .
 
 
 ## Virtuoso 8.3 PAGO AMI Description
@@ -114,7 +115,6 @@ source:
     oplami:hasRootDeviceType     "ebs" ;
     oplami:hasProductCodes       "marketplace: arw3vsijrf4mai6o0alwf5aut" ;
     oplami:hasAMIName            "Virtuoso-83-PAGO-2019-05-12" ;
-    is foaf:topic of             <http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtPayAsYouGoEBSBackedAMI> ;
     dcterms:isPartOf             <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
     skos:related                 <http://dbpedia.org/resource/Category:Cloud_platforms> ,
                                  <http://dbpedia.org/resource/Amazon_Web_Services> ,
@@ -125,6 +125,8 @@ source:
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#LinkedData> ,
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL> ;
     schema:isPartOf     		 <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> .
+
+<http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtPayAsYouGoEBSBackedAMI> foaf:topic <http://data.openlinksw.com/oplweb/product/Virtuoso-ami-0d348ef43a2b61e6f#this> .
 
 
 ## Virtuoso 8.2 PAGO AMI Description
@@ -153,7 +155,6 @@ source:
     oplami:hasRootDeviceType     "ebs" ;
     oplami:hasProductCodes       "marketplace: arw3vsijrf4mai6o0alwf5aut" ;
     oplami:hasAMIName            "Virtuoso-82-PAGO-2018-10-26" ;
-    is foaf:topic of             <http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtPayAsYouGoEBSBackedAMI> ;
     dcterms:isPartOf             <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
     skos:related                 <http://dbpedia.org/resource/Category:Cloud_platforms> ,
                                  <http://dbpedia.org/resource/Amazon_Web_Services> ,
@@ -165,6 +166,8 @@ source:
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL> ,
                                  <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
 	schema:isPartOf     		 <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> .
+
+<http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtPayAsYouGoEBSBackedAMI> foaf:topic <http://data.openlinksw.com/oplweb/product/Virtuoso-ami-0175c4a749cf1741f#this> .
 
 
 ## Virtuoso Universal Server (Closed Source) BYOL AMI Amazon Marketplace Page Description
@@ -191,8 +194,9 @@ source:
                         <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#LinkedData> ,
                         <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL> ;
 	schema:isPartOf     <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
-    wdrs:describedby    <> ;
-    is schema:about of  <> .
+    wdrs:describedby    <> .
+
+<> schema:about <https://aws.amazon.com/marketplace/pp/B00ZWMSNOG#> .
 
 
 ## Virtuoso 8.3 BYOL AMI Description
@@ -220,7 +224,6 @@ source:
     oplami:hasRootDeviceType     "ebs" ;
     oplami:hasProductCodes       "marketplace: arw3vsijrf4mai6o0alwf5aut" ;
     oplami:hasAMIName            "Virtuoso-83-BYOL-2019-05-12" ;
-    is foaf:topic of             <http://vos.openlinksw.com/owiki/wiki/VOS/VirtEBSBackedBYOLAMI> ;
     dcterms:isPartOf             <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
     skos:related                 <http://dbpedia.org/resource/Category:Cloud_platforms> ,
                                  <http://dbpedia.org/resource/Amazon_Web_Services> ,
@@ -231,6 +234,8 @@ source:
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#LinkedData> ,
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL> ;
 	schema:isPartOf     		 <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> .
+
+<http://vos.openlinksw.com/owiki/wiki/VOS/VirtEBSBackedBYOLAMI> foaf:topic <http://data.openlinksw.com/oplweb/product/Virtuoso-ami-0c39dc72cda79a561#this> .
 
 ## Virtuoso 8.2 BYOL AMI Description
 
@@ -257,7 +262,6 @@ source:
     oplami:hasRootDeviceType     "ebs" ;
     oplami:hasProductCodes       "marketplace: arw3vsijrf4mai6o0alwf5aut" ;
     oplami:hasAMIName            "Virtuoso-82-BYOL-2018-10-26" ;
-    is foaf:topic of             <http://vos.openlinksw.com/owiki/wiki/VOS/VirtEBSBackedBYOLAMI> ;
     dcterms:isPartOf             <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ;
     skos:related                 <http://dbpedia.org/resource/Category:Cloud_platforms> ,
                                  <http://dbpedia.org/resource/Amazon_Web_Services> ,
@@ -268,3 +272,5 @@ source:
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#LinkedData> ,
                                  <http://www.openlinksw.com/data/turtle/general/GlossaryOfTerms.ttl#NoSQL> ;
     schema:isPartOf     		 <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> .
+
+<http://vos.openlinksw.com/owiki/wiki/VOS/VirtEBSBackedBYOLAMI> foaf:topic <http://data.openlinksw.com/oplweb/product/Virtuoso-ami-02d19573d65a31e02#this> .
